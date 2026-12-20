@@ -1,0 +1,48 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "CallerRating",
+  "colors": {
+    "primary": "#0f766e"
+  },
+  "navigation": {
+    "groups": [
+      {
+        "group": "Get started",
+        "pages": [
+          "docs/index",
+          "docs/quickstart"
+        ]
+      },
+      {
+        "group": "Reference",
+        "pages": [
+          "docs/api",
+          "docs/mcp",
+          "docs/a2a"
+        ]
+      },
+      {
+        "group": "Policies",
+        "pages": [
+          "docs/limits",
+          "docs/terms",
+          "docs/security"
+        ]
+      }
+    ]
+  },
+  "navbar": {
+    "primary": {
+      "type": "button",
+      "label": "Look up a number",
+      "href": "https://callerrating.com"
+    }
+  },
+  "footer": {
+    "socials": {
+      "x": "https://x.com/CallerRating",
+      "github": "https://github.com/callerrating"
+    }
+  }
+}

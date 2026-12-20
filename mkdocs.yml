@@ -1,0 +1,16 @@
+site_name: CallerRating developer docs
+site_url: https://callerrating.readthedocs.io/
+site_description: Free read-only phone number lookup API and remote MCP server for "who called me?" questions.
+repo_url: https://github.com/callerrating/docs
+edit_uri: ""
+theme:
+  name: readthedocs
+nav:
+  - Overview: index.md
+  - Quick start: quickstart.md
+  - Public API: api.md
+  - MCP server: mcp.md
+  - A2A agent: a2a.md
+  - Limits: limits.md
+  - Terms of use: terms.md
+  - Security: security.md
